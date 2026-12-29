@@ -1,0 +1,6 @@
+gradio
+sentence-transformers
+chromadb
+openai
+python-dotenv
+pymupdf
