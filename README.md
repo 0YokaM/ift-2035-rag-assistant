@@ -8,6 +8,15 @@
 
 🔗 **[Try it live on Hugging Face Spaces](https://yokam-ift-2035-rag-assistant.hf.space/)**
 
+**Try asking:**
+- `What is beta-reduction?` / `C'est quoi la β-réduction ?`
+- `How does foldr work?`
+- `Génère-moi un exercice sur les fermetures` → then `Donne-moi la réponse`
+- `Explique comme si j'avais 10 ans`
+- `Évalue applyTwo (λy → y + 3) 5`
+
+Tested in French, English, and Spanish — the assistant retrieves the French course material and answers in the language of the question.
+
 ## Evaluation
 
 20 labeled questions (one expected chunk each) over the 74-chunk corpus:
